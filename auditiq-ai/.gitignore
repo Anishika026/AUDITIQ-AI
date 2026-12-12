@@ -1,0 +1,6 @@
+node_modules
+.venv
+*.db
+.env
+chroma_store
+uploads/*
